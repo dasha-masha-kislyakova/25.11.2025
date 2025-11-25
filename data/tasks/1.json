@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "links": [
+    "google.com",
+    "badlink.xx"
+  ],
+  "results": {
+    "badlink.xx": "not available",
+    "google.com": "available"
+  }
+}
